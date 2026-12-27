@@ -1,5 +1,5 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
-<modelVersion>4.0.0</modelVersion><groupId>co.sendery</groupId><artifactId>sendery-java</artifactId><version>0.1.10</version>
+<modelVersion>4.0.0</modelVersion><groupId>co.sendery</groupId><artifactId>sendery-java</artifactId><version>0.1.11</version>
 <name>sendery-java</name><description>Sendery template email SDK</description><url>https://sendery.co/en/docs</url>
 <licenses><license><name>MIT</name><url>https://opensource.org/license/mit</url></license></licenses>
 <developers><developer><id>sendery</id><name>Sendery contributors</name></developer></developers>
@@ -12,5 +12,5 @@
 <plugin><groupId>org.apache.maven.plugins</groupId><artifactId>maven-javadoc-plugin</artifactId><version>3.11.3</version><executions><execution><goals><goal>jar</goal></goals></execution></executions></plugin>
 </plugins></build><scm><url>https://github.com/sendery-co/sendery-java</url><connection>scm:git:https://github.com/sendery-co/sendery-java.git</connection><developerConnection>scm:git:ssh://git@github.com/sendery-co/sendery-java.git</developerConnection><tag>HEAD</tag></scm><profiles><profile><id>release</id><build><plugins>
 <plugin><groupId>org.apache.maven.plugins</groupId><artifactId>maven-gpg-plugin</artifactId><version>3.2.8</version><executions><execution><id>sign</id><phase>verify</phase><goals><goal>sign</goal></goals></execution></executions><configuration><gpgArguments><arg>--pinentry-mode</arg><arg>loopback</arg></gpgArguments></configuration></plugin>
-<plugin><groupId>org.sonatype.central</groupId><artifactId>central-publishing-maven-plugin</artifactId><version>0.11.0</version><extensions>true</extensions><configuration><publishingServerId>central</publishingServerId><autoPublish>true</autoPublish></configuration></plugin>
+<plugin><groupId>org.sonatype.central</groupId><artifactId>central-publishing-maven-plugin</artifactId><version>0.11.0</version><extensions>true</extensions><configuration><publishingServerId>central</publishingServerId><autoPublish>true</autoPublish><waitUntil>published</waitUntil></configuration></plugin>
 </plugins></build></profile></profiles></project>
